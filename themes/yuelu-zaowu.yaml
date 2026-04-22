@@ -1,0 +1,17 @@
+# 月鹿造物专属风格（内置示例主题）
+# 莫兰迪绿灰 + 橘棕强调 + 米白内框
+# —— 开源用户可以直接拿来用，也可以照着 _template.yaml 新建自己的主题
+name: yuelu-zaowu
+display: 月鹿造物专属风格（莫兰迪绿灰+橘棕+米白）
+
+palette:
+  primary: "#b8623a"           # 主色：章节编号、重点字、金句底色
+  accent: "#c27840"            # 辅色：装饰线、边框、引用框左边
+  bg_main: "#f4efe6"           # 正文背景（米白）
+  bg_outer: "#8a9a88"          # 最外层边框（莫兰迪绿灰）
+  text_main: "#3e3830"         # 正文字（深棕灰）
+  text_dark_bg: "#f4efe6"      # 深色卡片上的文字
+  card_bg: "#eee8dc"           # 浅色卡片/信息框
+  quote_bg: "#3e3830"          # 深色引言卡片背景
+  highlight_bg: "rgba(194,120,64,0.15)"  # 高亮标记背景
+  divider: "#c8b89c"           # 分割线颜色（米色）

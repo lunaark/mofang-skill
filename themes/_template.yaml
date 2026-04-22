@@ -1,0 +1,16 @@
+# 主题色板模板 —— 复制这份，改成你自己的主题
+# 必填：primary / text_main / bg_main；其余可留空由 extract_palette.py --derive 自动推导
+name: my-theme
+display: 我的主题（一句话描述）
+
+palette:
+  primary: ""              # 主色：章节编号、重点字、金句底色（必填）
+  accent: ""               # 辅色：装饰线、引用框左边（可留空，自动推导 = primary 亮 10%）
+  bg_main: ""              # 正文背景（必填，通常浅色）
+  bg_outer: ""             # 最外层边框色（可留空，自动推导 = primary 降饱和版）
+  text_main: ""            # 正文字（必填，通常深色）
+  text_dark_bg: ""         # 深色卡片上的文字（可留空 = bg_main）
+  card_bg: ""              # 浅色卡片/信息框（可留空 = bg_main 深一档）
+  quote_bg: ""             # 深色引言卡片背景（可留空 = text_main）
+  highlight_bg: ""         # 高亮标记背景（可留空，自动推导 = primary + 0.15 透明度）
+  divider: ""              # 分割线颜色（可留空，自动推导 = accent 浅色）
